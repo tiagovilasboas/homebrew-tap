@@ -1,8 +1,8 @@
 class ClaudeMultiAccount < Formula
   desc "Run multiple Claude accounts side by side on Mac, each with its own Dock icon"
   homepage "https://github.com/tiagovilasboas/claude-multi-account"
-  url "https://github.com/tiagovilasboas/claude-multi-account/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "e02fb1d64837fbaf89a612285a3259824866048b24e7b152ef4648a447435cb6"
+  url "https://github.com/tiagovilasboas/claude-multi-account/archive/refs/tags/v0.1.3.tar.gz"
+  sha256 "7e40d0a955094c94a7460b580e7e7854f8a0df6060b64b98cb398417ceb06fe8"
   license "MIT"
   head "https://github.com/tiagovilasboas/claude-multi-account.git", branch: "main"
 
