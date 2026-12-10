@@ -26,3 +26,24 @@ jobs:
       - run: brew test-bot --only-setup
 
       - run: brew test-bot --only-tap-syntax
+
+  install:
+    runs-on: macos-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        formula: [claude-multi-account, downshift]
+    steps:
+      - name: Set up Homebrew
+        uses: Homebrew/actions/setup-homebrew@main
+
+      - name: Tap this checkout
+        run: |
+          mkdir -p "$(brew --repository)/Library/Taps/tiagovilasboas"
+          ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/tiagovilasboas/homebrew-tap"
+
+      - name: Install from source
+        run: brew install --build-from-source tiagovilasboas/tap/${{ matrix.formula }}
+
+      - name: Test
+        run: brew test tiagovilasboas/tap/${{ matrix.formula }}
