@@ -7,6 +7,7 @@ Official Homebrew tap for agent harnesses, developer runtimes, and CLI tools by 
 | Formula | Description | Install Command |
 |---|---|---|
 | **[`agyo`](https://github.com/tiagovilasboas/antigravity-operator)** | Autonomous Session Agent Engine & Outer Harness for Google Antigravity | `brew install tiagovilasboas/tap/agyo` |
+| **[`claude-multi-account`](https://github.com/tiagovilasboas/claude-multi-account)** | Run several Claude accounts side by side on Mac, each with its own Dock icon (`cma`) | `brew install tiagovilasboas/tap/claude-multi-account` |
 | **[`downshift`](https://github.com/tiagovilasboas/downshift-ai)** | Context compaction and policy-aware subagent routing for AI coding agents | `brew install tiagovilasboas/tap/downshift` |
 
 ---
