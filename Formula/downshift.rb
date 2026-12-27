@@ -1,8 +1,8 @@
 class Downshift < Formula
   desc "Context compaction and policy-aware subagent routing for AI coding agents"
   homepage "https://downshift-ai.app/"
-  url "https://github.com/tiagovilasboas/downshift-ai/archive/refs/tags/v0.46.1.tar.gz"
-  sha256 "d9daefcb4e632ddd712c86193c855ed1486399439912524d1c8fd606868c9da4"
+  url "https://github.com/tiagovilasboas/downshift-ai/archive/refs/tags/v0.47.0.tar.gz"
+  sha256 "fe2828e91dea277d9cf45608b244233a9933e6ecc0b98b5cf1ed73999dce69cc"
   license "Apache-2.0"
   head "https://github.com/tiagovilasboas/downshift-ai.git", branch: "main"
 
